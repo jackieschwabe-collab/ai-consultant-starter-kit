@@ -11,3 +11,6 @@ A small, free set of ready-to-use AI prompts for consultants — copy, paste, an
 Open a prompt, copy it, paste it into your AI tool (Claude, ChatGPT, Gemini, or Copilot), fill in the `[brackets]`, and go. Works on any free tier — no setup required.
 
 — The Finisher Practice
+
+## More coming
+New prompts are added over time — check the commit history to see what's changed.
